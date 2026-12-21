@@ -26,6 +26,17 @@ flowchart TD
     LLM --> PII["Checksum Regex + modernbert-tr-pii-ner"]
 ```
 
+
+## System Architecture & Query Workflow Diagrams
+
+![ExSLM On-Premise Architecture & Trust Boundary](figures/fig1_architecture.png)
+
+![ExSLM Query Workflow & Guardrails](figures/fig2_query_workflow.png)
+
+## Retrieval Ablations & Measured Negative Results
+
+![ExSLM Retrieval Ablations Chart](figures/fig3_retrieval_ablations.png)
+
 ## Verified Benchmarks (654-Question Dual-Judge Eval Suite)
 
 | Dimension | Measured Result | Notes |
